@@ -1,0 +1,6 @@
+Hello World My Name is Walid Habibi
+Im Student in 1337 Khouribga (42-network)
+Im Working In Project his Name is Get Next Line
+Concept Get Next Line evry Call Function
+We Are using helper Function like Write Open 
+Read and Static Variables
