@@ -6,7 +6,7 @@
 /*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:58:44 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/11/30 11:42:08 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/01 13:00:43 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,9 +25,9 @@ size_t	gnl_strlen(char *str)
 	return (i);
 }
 
-void	gnl_substr_loop(char *str, char *s, unsigned int start, size_t len)
+void	gnl_substr_loop(char *str, char *s, size_t start, size_t len)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (i < len)
@@ -38,9 +38,8 @@ void	gnl_substr_loop(char *str, char *s, unsigned int start, size_t len)
 	str[i] = '\0';
 }
 
-char	*gnl_substr(char *s, unsigned int start, size_t len)
+char	*gnl_substr(char *s, size_t start, size_t len)
 {
-	int		i;
 	size_t	len_s;
 	char	*str;
 
@@ -68,6 +67,8 @@ char	*gnl_check_new_line(char *store)
 {
 	int	i;
 
+	if (!store)
+		return (NULL);
 	i = 0;
 	while (store[i] != '\n')
 	{
