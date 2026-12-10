@@ -1,0 +1,7 @@
+A Day at 1337 Coding School
+Today started early. I arrived at the campus before most of the students. The building was quiet, and the computer rooms were almost empty. I opened my computer, connected to the network, and checked the tasks I had planned for the day.
+My main goal was to understand how Get Next Line works. I started by reading the file one part at a time. The function reads a fixed number of bytes, stores the data, and returns one line whenever it finds a newline character.
+At first, I made several mistakes with memory management. Sometimes I forgot to free an old string after creating a new one. Other times, I lost the address of an allocated block. I used small tests to find these problems instead of changing many things at once.
+After lunch, I worked with a friend. We compared our ideas and tested different buffer sizes. A buffer size of one made it easier to understand how the function behaves when it reads only a single character at a time.
+Before leaving, I wrote down everything I had learned. The most important lesson was to understand who owns each allocated string and when that memory should be released.
+Tomorrow, I will continue working on the bonus part and test multiple file descriptors.

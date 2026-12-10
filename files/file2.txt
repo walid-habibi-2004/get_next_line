@@ -1,0 +1,9 @@
+The Importance of Teamwork in Software Development
+A group of students decided to build a simple application to help people in their neighborhood share useful information. The idea was simple: residents could publish announcements, ask questions, and offer help when someone needed it.
+They divided the work into small tasks. One student designed the database, another prepared the backend routes, and two others worked on the user interface.
+During the first week, the team focused on the most important features. Users could create an account, publish a message, and read messages written by other people.
+Later, they discovered that two parts of the application used different names for the same information. This caused errors when the frontend sent data to the backend.
+Instead of adding quick fixes everywhere, they discussed the problem and chose one consistent structure.
+The project taught them that communication is as important as programming. A clear plan, simple interfaces, and regular testing helped the team avoid unnecessary problems.
+They decided to keep improving the application one feature at a time. Every member had a responsibility, and everyone understood the general architecture of the project.
+At the end of the month, they presented their work. The application was not perfect, but it was functional and gave them valuable experience.
