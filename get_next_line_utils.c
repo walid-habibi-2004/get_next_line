@@ -3,14 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_utils.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:58:44 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/01 13:00:43 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/10 22:57:51 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdlib.h>
 #include "get_next_line.h"
 
 size_t	gnl_strlen(char *str)

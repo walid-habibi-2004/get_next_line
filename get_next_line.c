@@ -3,22 +3,27 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:59:59 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/01 13:48:42 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/10 23:57:04 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-#include <stdio.h>
 
 char	*gnl_last_line(char **store)
 {
 	char	*line;
 
-	if (!*store || !(*store[0]))
+	if (!*store)
 		return (NULL);
+	if (!(*store)[0])
+	{
+		free(*store);
+		*store = NULL;
+		return (NULL);
+	}
 	line = gnl_substr(*store, 0, gnl_strlen(*store));
 	if (!line)
 		return (NULL);
@@ -75,6 +80,8 @@ char	*get_next_line(int fd)
 	static char	*store;
 	char		*buf;
 
+	if (BUFFER_SIZE == 0 || fd < 0)
+		return (0);
 	buf = malloc(BUFFER_SIZE + 1);
 	if (!buf)
 		return (NULL);

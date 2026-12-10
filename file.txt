@@ -1,5 +1,0 @@
-Error: TOO_MANY_LINES       (line:  48, col:   1):	Function has more than 25 lines
-Error: MISALIGNED_VAR_DECL  (line:  53, col:  13):	Misaligned variable declaration
-Error: MISALIGNED_VAR_DECL  (line:  54, col:  13):	Misaligned variable declaration
-Error: MISALIGNED_VAR_DECL  (line:  55, col:  13):	Misaligned variable declaration
-Error: TOO_MANY_LINES       (line:  86, col:   1):	Function has more than 25 lines
