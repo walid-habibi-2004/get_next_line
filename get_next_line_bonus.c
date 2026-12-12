@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 22:55:20 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/11 00:01:40 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/11 23:02:11 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,9 +80,9 @@ char	*get_next_line(int fd)
 	static char	*store[1024];
 	char		*buf;
 
-	if (BUFFER_SIZE == 0 || (fd < 0 || fd >= 1024))
+	if (BUFFER_SIZE <= 0 || (fd < 0 || fd >= 1024))
 		return (0);
-	buf = malloc(BUFFER_SIZE + 1);
+	buf = malloc((size_t)BUFFER_SIZE + 1);
 	if (!buf)
 		return (NULL);
 	while (!store[fd] || !gnl_check_new_line(store[fd]))

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:01:49 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/10 23:10:24 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/11 23:36:32 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,15 +19,25 @@ int	main(void)
 	int		fd;
 	char	*line;
 
-	fd = open("./files/file1.txt", O_RDONLY);
-	printf("fd = %d\n", fd);
-	if (fd < 0)
-		return (1);
-	while ((line = get_next_line(fd)))
-	{
-		printf("%s", line);
-		free(line);
-	}
+	// int fd1 = open("test.txt",O_CREAT | O_RDWR , 0777);
+	// printf("%d\n", fd1);
+	// int	x = write(fd1, "walid habibi\n", 13);
+	// printf("x = %d\n", x);
+	int	fd1 = open("./files/file2.txt", O_RDONLY);
+
+	line = get_next_line(fd1);
+	printf("%s\n", line);
+	free(line);
+	close(fd);
+	fd1 = open("./files/file2.txt", O_RDONLY);
+	line = get_next_line(fd1);
+	printf("%s\n", line);
+	free(line);
+
+	line = get_next_line(fd1);
+	printf("%s\n", line);
+	free(line);
+
 	close(fd);
 	return (0);
 }

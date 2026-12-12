@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:59:59 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/10 23:57:04 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/11 23:02:29 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,9 +80,9 @@ char	*get_next_line(int fd)
 	static char	*store;
 	char		*buf;
 
-	if (BUFFER_SIZE == 0 || fd < 0)
+	if (BUFFER_SIZE <= 0 || fd < 0)
 		return (0);
-	buf = malloc(BUFFER_SIZE + 1);
+	buf = malloc((size_t)BUFFER_SIZE + 1);
 	if (!buf)
 		return (NULL);
 	while (!store || !gnl_check_new_line(store))

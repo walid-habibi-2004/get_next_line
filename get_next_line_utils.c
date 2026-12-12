@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_utils.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wahabibi <wahabibi@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: wahabibi <wahabibi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:58:44 by wahabibi          #+#    #+#             */
-/*   Updated: 2026/12/10 22:57:51 by wahabibi         ###   ########.fr       */
+/*   Updated: 2026/12/11 23:03:24 by wahabibi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ char	*gnl_check_new_line(char *store)
 	if (!store)
 		return (NULL);
 	i = 0;
-	while (store[i] != '\n')
+	while (store[i] != 'a')
 	{
 		if (store[i] == '\0')
 			return (NULL);
